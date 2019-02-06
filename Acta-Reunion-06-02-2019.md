@@ -24,7 +24,7 @@ Arquitectura	MVC (Modelo Vista - Controlador).
 Cliente  <--------------> AplicacionWeb <-----------> POD	
 
 
-**## DESARROLLO DE LA REUNION:**  librería RDF y autentificador.
+## **## DESARROLLO DE LA REUNION:**  librería RDF y autentificador.
 La documentación se realizará mediante las plantillas proporcionadas en el proyecto compartido. El formato elegido será ASCIIDOC.
 El reparto del trabajo de realización de los apartados la documentación es:
 * -	1.1, 1.2 y 1.3: José (exceptuando el último apartado).
