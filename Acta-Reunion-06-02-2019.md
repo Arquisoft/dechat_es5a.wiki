@@ -1,3 +1,5 @@
+Inicio Reunion 06/02/2019 15:00
+Fin Reunion 06/02/2019 17:15
 ## **PARTICIPANTES:**
 * 1. -	Carlos Gómez Colmenero 		UO257386
 * 2. -	Enrique Fernández Manzano	UO257742
