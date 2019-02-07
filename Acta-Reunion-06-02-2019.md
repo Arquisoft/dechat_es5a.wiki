@@ -16,7 +16,7 @@ Fin Reunion 06/02/2019 17:15
 
 ## **ARQUITECTURA DE LA APLICACIÓN:**
 Lenguaje/s	Utilizaremos el framework Angular con el lenguaje JavaScript.
-Entorno de Desarrollo	STS.
+Entorno de Desarrollo el preferido por cada uno (WebStorm ...).
 Arquitectura	MVC (Modelo Vista - Controlador).
 
 ## **ESQUEMA DE LA APLICACIÓN:**
