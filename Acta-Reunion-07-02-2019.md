@@ -14,3 +14,8 @@ Instalación de entornos de desarrollo
 Creación proyecto base de angular y solid
 Repaso de Arc42
 
+## **DESARROLLO DE LA REUNION:**
+
+Durante la reunión, estuvimos informándonos acerca de las tecnologías que emplearíamos, el entorno de desarrollo, librerías necesarias, etcétera. 
+Asimismo, resolvimos dudas entre nosotros acerca de todo el material necesario para la realización del proyecto.
+
