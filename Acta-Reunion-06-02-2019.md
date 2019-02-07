@@ -33,6 +33,7 @@ El reparto del trabajo de realización de los apartados la documentación es:
 * -	4: Víctor.
 * -	9: Enrique.
 * -	11: Daniel.
+
 De la misma manera, el grupo acordó reunirse todos los miércoles de semana a las 15:00.
 
 Para la próxima reunión, los miembros buscaran una forma de conectarse al servidor mediante su POD. 
