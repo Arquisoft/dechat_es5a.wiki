@@ -11,10 +11,9 @@ Decentralized chat app based on the [solid specifications](https://github.com/so
 
 ### Developers
 
-PARTICIPANTES:
-Carlos Gómez Colmenero          UO257386
-Enrique Fernández Manzano	UO257742
-Laura Marcela Sánchez Peláez    UO244741
-Víctor Manuel Chaves García	UO245494
-José Luis González Bugallo	UO244702
-Daniel Fernández Romeral	UO257461
+* Carlos Gómez Colmenero          UO257386
+* Enrique Fernández Manzano	UO257742
+* Laura Marcela Sánchez Peláez    UO244741
+* Víctor Manuel Chaves García	UO245494
+* José Luis González Bugallo	UO244702
+* Daniel Fernández Romeral	UO257461
