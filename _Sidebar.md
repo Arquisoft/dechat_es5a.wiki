@@ -2,3 +2,17 @@
 * [Acta Reunión 06/02/2019](https://github.com/Arquisoft/dechat_es5a/wiki/Acta-Reunion-06-02-2019)
 * [Acta Reunión 07/02/2019](https://github.com/Arquisoft/dechat_es5a/wiki/Acta-Reunion-07-02-2019)
 * [Acta Reunión 27/02/2019](https://github.com/Arquisoft/dechat_es5a/wiki/Acta-Reunion-27-02-2019)
+
+# Projects
+* [Solid File Client] (https://github.com/jeff-zucker/solid-file-client)
+* [Solid Shell] (https://github.com/jeff-zucker/solid-shell)
+* [Solid Ide] (https://github.com/jeff-zucker/solid-ide/) 
+* [Generator Solid Angular] (https://github.com/Inrupt-inc/generator-solid-angular)
+* [Node Solid Server] (https://github.com/solid/node-solid-server)
+* [Solid Chess] (https://github.com/pheyvaer/solid-chess?files=1)
+
+#Forum
+* [Upload Files in Solid Ide and File Client] (https://forum.solidproject.org/t/solid-ide-and-solid-file-client-now-do-uploads/1361)
+* [How to delete a pod] (https://forum.solidproject.org/t/how-can-i-delete-my-account-on-a-solid-pod-provider/25)
+
+
