@@ -7,7 +7,7 @@
 * [Solid File Client](https://github.com/jeff-zucker/solid-file-client)
 * [Solid Shell](https://github.com/jeff-zucker/solid-shell)
 * [Solid Ide](https://github.com/jeff-zucker/solid-ide/) 
-* [Solid Explorer] (https://nmalcev.github.io/pod-explorer/)
+* [Solid Explorer](https://nmalcev.github.io/pod-explorer/)
 * [Generator Solid Angular](https://github.com/Inrupt-inc/generator-solid-angular)
 * [Node Solid Server](https://github.com/solid/node-solid-server)
 * [Solid Chess](https://github.com/pheyvaer/solid-chess?files=1)
