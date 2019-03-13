@@ -17,8 +17,9 @@ Fin Reunión 13/03/2019 20:30
 *      Se ha estudiado el uso del inbox para notificar la llegada de mensajes
 
 ## **Decisiones tomadas:**
-* -     Por la falta de tiempo hemos decidido realizar esta version no usar archivos ttl ni sparql
-* -     Se ha decidido posponer el uso del inbox para la siguiente entrega
+
+*      Por la falta de tiempo hemos decidido realizar esta version no usar archivos ttl ni sparql
+*      Se ha decidido posponer el uso del inbox para la siguiente entrega
 
 Durante la reunión se ha desarrollado entre todo el equipo de forma equitativa las diferentes tareas realizadas, por lo que los commits en parte no reflejan las tareas realizadas por cada uno ya que hemos compartido ordenadores.
 
