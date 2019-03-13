@@ -9,7 +9,8 @@ Fin Reunión 13/03/2019 20:30
 * 6. -	Daniel Fernández Romeral		UO257461
 
 ## **PUNTOS QUE TRATAR EN LA REUNION:**
-* 	Estudio de creación de archivos ttl y consultarlos con sparql
+
+*      Estudio de creación de archivos ttl y consultarlos con sparql
 *      Desarrollo de creación de archivos en cada pod con los mensajes
 *      Obtención de los mensajes de cada pod
 *      Ventana del chat
