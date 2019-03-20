@@ -3,7 +3,7 @@
 * [Acta Reunión 07/02/2019](https://github.com/Arquisoft/dechat_es5a/wiki/Acta-Reunion-07-02-2019)
 * [Acta Reunión 27/02/2019](https://github.com/Arquisoft/dechat_es5a/wiki/Acta-Reunion-27-02-2019)
 * [Acta Reunión 13/03/2019](https://github.com/Arquisoft/dechat_es5a/wiki/Acta-Reunion-13-03-2019)
-* [Acta Reunión 13/03/2019](https://github.com/Arquisoft/dechat_es5a/wiki/Acta-Reunion-20-03-2019)
+* [Acta Reunión 20/03/2019](https://github.com/Arquisoft/dechat_es5a/wiki/Acta-Reunion-20-03-2019)
 
 # Spec
 * [The Solid spec and architecture](https://github.com/solid/solid-spec)
