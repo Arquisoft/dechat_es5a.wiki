@@ -17,6 +17,7 @@
 * [Generator Solid Angular](https://github.com/Inrupt-inc/generator-solid-angular)
 * [Node Solid Server](https://github.com/solid/node-solid-server)
 * [Solid Chess](https://github.com/pheyvaer/solid-chess?files=1)
+* [Sanitary Checker (ARC42 Example)](https://hsc.aim42.org/documentation/hsc_arc42.html#_html_sanity_checker_architecture_documentation)
 
 # Forum
 * [Upload Files in Solid Ide and File Client](https://forum.solidproject.org/t/solid-ide-and-solid-file-client-now-do-uploads/1361)
